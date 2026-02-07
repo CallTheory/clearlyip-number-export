@@ -45,6 +45,12 @@ sudo apt install curl jq
 
 This will create a `numbers.txt` file in the project directory containing one phone number per line.
 
+By default, numbers are exported **without** the `+` prefix (e.g. `18005551234`). To include the `+` prefix for full E.164 format (e.g. `+18005551234`), pass the `--e164-with-plus` flag:
+
+```bash
+./generate.sh --e164-with-plus
+```
+
 Upload that file to [freecallerregistry.com](https://freecallerregistry.com) (or similar)
 
 ## License
